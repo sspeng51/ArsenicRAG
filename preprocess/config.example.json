@@ -1,0 +1,46 @@
+{
+  "input_dir": "input",
+  "output_dir": "output",
+  "supported_extensions": [
+    ".pdf",
+    ".docx",
+    ".doc",
+    ".txt",
+    ".md"
+  ],
+  "min_line_length": 2,
+  "remove_page_numbers": true,
+  "remove_headers_footers": true,
+  "header_footer_repeat_threshold": 3,
+  "keep_sections": [
+    "title",
+    "abstract",
+    "keywords",
+    "introduction",
+    "methods",
+    "results",
+    "discussion",
+    "conclusion",
+    "acknowledgments",
+    "related_work"
+  ],
+  "drop_sections": [
+    "author_bio",
+    "copyright",
+    "appendix_metadata",
+    "references"
+  ],
+  "keep_authors": false,
+  "keep_references": false,
+  "min_paragraph_length": 30,
+  "enable_compression": true,
+  "duplicate_sentence_threshold": 0.92,
+  "min_sentence_length": 8,
+  "target_compression_ratio": 0.25,
+  "output_format": "md",
+  "keep_source_extension_in_name": true,
+  "max_workers": 1,
+  "per_file_timeout": 10,
+  "log_file": "preprocess.log",
+  "error_report_file": "error_report.json"
+}

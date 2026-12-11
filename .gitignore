@@ -1,0 +1,12 @@
+.env
+.env.*
+__pycache__/
+.venv/
+data/
+input/
+output/
+node_modules/
+*.log
+error_report.json
+processed_manifest.json
+glyph_report.txt

@@ -1,0 +1,846 @@
+{
+  "version": "2.0",
+  "rules": [
+    {
+      "id": "RET-AS-001",
+      "title": "砷形态",
+      "keywords": [
+        "形态",
+        "价态",
+        "物相",
+        "总砷",
+        "speciation",
+        "arsenite",
+        "arsenate",
+        "As(III)",
+        "As(V)"
+      ],
+      "knowledge": {
+        "zh": [
+          "砷形态分析",
+          "溶解态与颗粒态"
+        ],
+        "en": [
+          "arsenic speciation",
+          "dissolved and particulate arsenic"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "含有",
+          "氧化/还原",
+          "检测"
+        ]
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-002",
+      "title": "砷去向",
+      "keywords": [
+        "脱砷",
+        "除砷",
+        "回收",
+        "固定",
+        "净化",
+        "流向",
+        "removal",
+        "recovery",
+        "immobilization"
+      ],
+      "knowledge": {
+        "zh": [
+          "砷物料衡算",
+          "砷在各相的分配"
+        ],
+        "en": [
+          "arsenic mass balance",
+          "arsenic partitioning"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "富集于",
+          "挥发进入",
+          "脱除/去除"
+        ]
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-003",
+      "title": "工艺选择",
+      "keywords": [
+        "最好",
+        "最佳",
+        "路线",
+        "方案",
+        "技术选择",
+        "比较",
+        "选型",
+        "best",
+        "route",
+        "compare",
+        "technology"
+      ],
+      "knowledge": {
+        "zh": [
+          "工艺适用条件",
+          "二次废物"
+        ],
+        "en": [
+          "process applicability",
+          "secondary waste"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "采用工艺",
+          "处理/治理",
+          "产生"
+        ]
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-004",
+      "title": "工程成熟度",
+      "keywords": [
+        "工业应用",
+        "工业运行",
+        "中试",
+        "小试",
+        "成熟",
+        "规模化",
+        "专利",
+        "industrial application",
+        "industrial operation",
+        "pilot",
+        "full-scale",
+        "patent"
+      ],
+      "knowledge": {
+        "zh": [
+          "试验规模",
+          "工业运行记录"
+        ],
+        "en": [
+          "test scale",
+          "full-scale operation"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "制造/实施方",
+          "发生于"
+        ]
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-005",
+      "title": "稳定性",
+      "keywords": [
+        "稳定",
+        "浸出毒性",
+        "固化",
+        "长期",
+        "stability",
+        "leachability",
+        "leach testing",
+        "solidification"
+      ],
+      "knowledge": {
+        "zh": [
+          "浸出试验",
+          "试验条件与时长"
+        ],
+        "en": [
+          "leach testing",
+          "test conditions and duration"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "溶解",
+          "检测",
+          "参数为"
+        ]
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-006",
+      "title": "标准适用性",
+      "keywords": [
+        "达标",
+        "标准",
+        "危废",
+        "危险废物",
+        "排放",
+        "处置",
+        "合规",
+        "法规",
+        "限值",
+        "compliance",
+        "regulation",
+        "disposal",
+        "hazardous",
+        "discharge",
+        "regulatory limit",
+        "discharge limit"
+      ],
+      "knowledge": {
+        "zh": [
+          "标准适用范围",
+          "标准版本"
+        ],
+        "en": [
+          "standard scope of application",
+          "standard version"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "达到",
+          "排放",
+          "属于/是一种"
+        ]
+      },
+      "priority": 60
+    },
+    {
+      "id": "RET-AS-007",
+      "title": "异常诊断",
+      "keywords": [
+        "异常",
+        "下降",
+        "变差",
+        "突变",
+        "故障",
+        "诊断",
+        "abnormal",
+        "failure",
+        "diagnosis"
+      ],
+      "knowledge": {
+        "zh": [
+          "工况变化",
+          "监测数据"
+        ],
+        "en": [
+          "operating condition changes",
+          "monitoring data"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "参数为",
+          "检测"
+        ]
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-008",
+      "title": "衡算口径",
+      "keywords": [
+        "浓度",
+        "去除率",
+        "回收率",
+        "衡算",
+        "流量",
+        "干基",
+        "湿基",
+        "计算",
+        "稀释",
+        "单位",
+        "concentration",
+        "balance",
+        "flow",
+        "dilution",
+        "efficiency",
+        "mg/L",
+        "ppm"
+      ],
+      "knowledge": {
+        "zh": [
+          "质量流率",
+          "衡算边界"
+        ],
+        "en": [
+          "mass flow rate",
+          "mass balance boundary"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "参数为",
+          "检测"
+        ]
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-009",
+      "title": "成本口径",
+      "keywords": [
+        "成本",
+        "投资",
+        "费用",
+        "报价",
+        "价格",
+        "市场",
+        "收益",
+        "cost",
+        "price",
+        "investment",
+        "profit"
+      ],
+      "knowledge": {
+        "zh": [
+          "技术经济分析",
+          "成本边界"
+        ],
+        "en": [
+          "techno-economic analysis",
+          "cost boundary"
+        ]
+      },
+      "graph": {
+        "relations": []
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-010",
+      "title": "采样检测",
+      "keywords": [
+        "采样",
+        "检测",
+        "过滤",
+        "检出限",
+        "保存",
+        "重复测量",
+        "sampling",
+        "sample",
+        "filtration",
+        "detection limit",
+        "preservation",
+        "measurement"
+      ],
+      "knowledge": {
+        "zh": [
+          "样品前处理",
+          "检出限"
+        ],
+        "en": [
+          "sample preparation",
+          "detection limit"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "检测",
+          "参数为"
+        ]
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-011",
+      "title": "药剂配比",
+      "keywords": [
+        "铁砷比",
+        "配比",
+        "摩尔比",
+        "质量比",
+        "药量",
+        "药剂",
+        "投加",
+        "Fe/As",
+        "Fe:As",
+        "molar",
+        "mass ratio",
+        "dose",
+        "dosage",
+        "reagent",
+        "stoichiometry"
+      ],
+      "knowledge": {
+        "zh": [
+          "理论化学计量",
+          "实际投加量"
+        ],
+        "en": [
+          "theoretical stoichiometry",
+          "actual reagent dose"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "消耗",
+          "参数为",
+          "共沉淀"
+        ]
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-012",
+      "title": "循环物流",
+      "keywords": [
+        "循环",
+        "回流",
+        "返料",
+        "旁路",
+        "库存",
+        "recycle",
+        "recycling",
+        "recirculation",
+        "return",
+        "bypass",
+        "inventory"
+      ],
+      "knowledge": {
+        "zh": [
+          "循环物流衡算",
+          "砷库存变化"
+        ],
+        "en": [
+          "recycle stream mass balance",
+          "arsenic inventory change"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "富集于",
+          "消耗",
+          "产生"
+        ]
+      },
+      "priority": 40
+    },
+    {
+      "id": "RET-AS-013",
+      "title": "术语与分类",
+      "priority": 10,
+      "keywords": [
+        "是什么",
+        "定义",
+        "含义",
+        "属于什么",
+        "what is",
+        "what are",
+        "definition",
+        "define"
+      ],
+      "knowledge": {
+        "zh": [
+          "术语定义与分类",
+          "定义适用范围"
+        ],
+        "en": [
+          "term definition and classification",
+          "definition scope"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "属于/是一种"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-014",
+      "title": "操作参数与条件",
+      "priority": 40,
+      "keywords": [
+        "pH",
+        "温度",
+        "压力",
+        "停留时间",
+        "反应时间",
+        "操作窗口",
+        "参数",
+        "temperature",
+        "pressure",
+        "residence time",
+        "reaction time",
+        "operating window",
+        "parameter"
+      ],
+      "knowledge": {
+        "zh": [
+          "参数对应的物料与试验条件",
+          "参数变化与效果数据"
+        ],
+        "en": [
+          "material and experimental conditions for parameters",
+          "parameter response data"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "参数为",
+          "发生于"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-015",
+      "title": "反应机理与路径",
+      "priority": 50,
+      "keywords": [
+        "机理",
+        "机制",
+        "反应路径",
+        "反应方程",
+        "mechanism",
+        "reaction pathway",
+        "reaction equation"
+      ],
+      "knowledge": {
+        "zh": [
+          "反应路径与产物证据",
+          "机理验证方法"
+        ],
+        "en": [
+          "reaction pathway and product evidence",
+          "mechanism validation methods"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "转化为",
+          "氧化/还原",
+          "产生"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-016",
+      "title": "共存组分与选择性",
+      "priority": 50,
+      "keywords": [
+        "共存",
+        "干扰",
+        "竞争",
+        "选择性",
+        "共存离子",
+        "coexisting",
+        "interference",
+        "competition",
+        "selectivity",
+        "competing ions"
+      ],
+      "knowledge": {
+        "zh": [
+          "共存组分浓度与干扰试验",
+          "选择性及有价元素损失"
+        ],
+        "en": [
+          "coexisting species and interference tests",
+          "selectivity and valuable element loss"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "含有",
+          "消耗",
+          "吸附"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-017",
+      "title": "物料特性与前处理",
+      "priority": 45,
+      "keywords": [
+        "矿相",
+        "粒度",
+        "含水率",
+        "预处理",
+        "前处理",
+        "粒径",
+        "mineralogy",
+        "particle size",
+        "moisture",
+        "pretreatment",
+        "pre-treatment"
+      ],
+      "knowledge": {
+        "zh": [
+          "物料组成与表征",
+          "前处理条件及影响"
+        ],
+        "en": [
+          "material composition and characterization",
+          "pretreatment conditions and effects"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "含有",
+          "检测",
+          "采用工艺"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-018",
+      "title": "设备与流程衔接",
+      "priority": 40,
+      "keywords": [
+        "设备",
+        "反应器",
+        "装置",
+        "流程衔接",
+        "堵塞",
+        "腐蚀",
+        "equipment",
+        "reactor",
+        "installation",
+        "clogging",
+        "corrosion"
+      ],
+      "knowledge": {
+        "zh": [
+          "设备适用物料与运行条件",
+          "上下游流程与故障记录"
+        ],
+        "en": [
+          "equipment feed and operating conditions",
+          "upstream and downstream process records"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "发生于",
+          "采用工艺",
+          "参数为"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-019",
+      "title": "气相迁移与安全",
+      "priority": 70,
+      "keywords": [
+        "砷化氢",
+        "逸散",
+        "泄漏",
+        "暴露",
+        "职业",
+        "安全",
+        "arsine",
+        "AsH3",
+        "fugitive",
+        "leak",
+        "exposure",
+        "occupational",
+        "safety",
+        "leakage"
+      ],
+      "knowledge": {
+        "zh": [
+          "气体产生条件与监测证据",
+          "风险控制与适用安全资料"
+        ],
+        "en": [
+          "gas generation conditions and monitoring evidence",
+          "risk controls and applicable safety documents"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "污染/危害",
+          "产生",
+          "检测"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-020",
+      "title": "吸附与解吸",
+      "priority": 45,
+      "keywords": [
+        "吸附",
+        "解吸",
+        "再生",
+        "吸附容量",
+        "adsorption",
+        "desorption",
+        "regeneration",
+        "adsorption capacity"
+      ],
+      "knowledge": {
+        "zh": [
+          "吸附条件与容量计算基准",
+          "解吸再生与竞争组分"
+        ],
+        "en": [
+          "adsorption conditions and capacity basis",
+          "desorption regeneration and competing species"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "吸附",
+          "参数为",
+          "溶解"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-021",
+      "title": "沉淀与结晶",
+      "priority": 45,
+      "keywords": [
+        "沉淀",
+        "共沉淀",
+        "结晶",
+        "precipitation",
+        "coprecipitation",
+        "crystallization",
+        "crystallisation"
+      ],
+      "knowledge": {
+        "zh": [
+          "沉淀结晶条件与产物表征",
+          "固液分离与残余砷"
+        ],
+        "en": [
+          "precipitation conditions and product characterization",
+          "solid liquid separation and residual arsenic"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "沉淀",
+          "共沉淀",
+          "转化为"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-022",
+      "title": "浸出与分离",
+      "priority": 45,
+      "keywords": [
+        "浸出",
+        "萃取",
+        "膜分离",
+        "反渗透",
+        "leaching",
+        "extraction",
+        "membrane",
+        "reverse osmosis"
+      ],
+      "knowledge": {
+        "zh": [
+          "浸出分离条件与元素分配",
+          "回收液与残余物去向"
+        ],
+        "en": [
+          "leaching separation conditions and element partitioning",
+          "recovered solution and residue destinations"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "溶解",
+          "脱除/去除",
+          "回收"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-023",
+      "title": "热力学与动力学",
+      "priority": 45,
+      "keywords": [
+        "热力学",
+        "动力学",
+        "平衡",
+        "速率",
+        "活化能",
+        "thermodynamic",
+        "kinetic",
+        "equilibrium",
+        "reaction rate",
+        "activation energy",
+        "thermodynamics",
+        "kinetics"
+      ],
+      "knowledge": {
+        "zh": [
+          "模型假设与适用条件",
+          "拟合数据与独立验证"
+        ],
+        "en": [
+          "model assumptions and applicability",
+          "fitting data and independent validation"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "参数为",
+          "转化为"
+        ]
+      }
+    },
+    {
+      "id": "RET-AS-024",
+      "title": "矛盾结果与失败边界",
+      "priority": 55,
+      "keywords": [
+        "矛盾",
+        "冲突",
+        "不一致",
+        "失败案例",
+        "失效",
+        "不稳定",
+        "不能",
+        "conflict",
+        "inconsistent",
+        "failure case",
+        "unstable",
+        "limitation",
+        "无法去除",
+        "无效",
+        "ineffective",
+        "cannot remove",
+        "failed",
+        "fails"
+      ],
+      "knowledge": {
+        "zh": [
+          "不利条件与失败案例",
+          "来源之间工况和方法差异"
+        ],
+        "en": [
+          "adverse conditions and failure cases",
+          "condition and method differences between sources"
+        ]
+      },
+      "graph": {
+        "relations": [
+          "参数为",
+          "检测",
+          "分解"
+        ]
+      }
+    }
+  ],
+  "limits": {
+    "maxRules": 4,
+    "maxFocusTerms": 8,
+    "maxRelations": 8
+  },
+  "domainTerms": [
+    "AsH3",
+    "FeAsO4",
+    "Fe:As"
+  ]
+}
